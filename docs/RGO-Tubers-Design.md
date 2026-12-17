@@ -26,16 +26,23 @@ questions.
 
 ## Location decisions
 
-The location review currently contains only two provisional Cassava
-suggestions carried over from Just Fruits: Biobio and Sachchaa Mukku. They are
-leads for review, not approved assignments. A complete candidate inventory
-and decisions for all three crops remain to be developed.
+The location review contains two provisional Cassava suggestions carried over
+from Just Fruits (Biobio and Sachchaa Mukku) and two provisional Taro
+suggestions from Melanesia (Biak and Ghari). They are leads for review, not
+approved assignments. A complete candidate inventory and decisions for all
+three crops remain to be developed.
 
 For the New World review, use existing `legumes` RGOs across most of Central
 and South America as priority candidates for replacement with cassava or sweet
 potato. This is a regional design direction rather than an automatic mapping:
 choose between the two crops from start-date and location-specific evidence,
 and retain legumes where the evidence supports them.
+
+For the Old World taro review, prioritize locations with a `tropical` or
+`subtropical` climate whose effective-start RGO is `legumes`. Treat these as
+strong candidates for taro replacement, not automatic assignments; review
+location-specific and start-date evidence, and retain legumes where the
+evidence supports them.
 
 For each location, distinguish pre-1337 cultivation from later diffusion,
 require location-specific evidence where available, and keep uncertain

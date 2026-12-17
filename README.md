@@ -6,8 +6,9 @@ Artwork and research tooling are scaffolded; game definitions, location
 assignments, balancing, and production changes have not yet been implemented.
 
 The design treats crop origins and later diffusion as separate historical
-questions. The initial location review carries over two provisional Cassava
-proposals from Just Fruits; it is not a complete location inventory.
+questions. The initial location review includes two provisional Cassava
+proposals carried over from Just Fruits and two provisional Taro proposals
+from Melanesia; it is not a complete location inventory.
 
 See the [design notes](docs/RGO-Tubers-Design.md),
 [location review](decisions/tuber-location-review.md),
