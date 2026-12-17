@@ -3,8 +3,8 @@
 The research workflow prepares evidence and reviewable RGO candidates for
 locations in [the tuber location review](../decisions/tuber-location-review.md).
 It never changes assignments in game files. Candidate suggestions are leads
-for review, not historical conclusions. The current review contains only two
-provisional Cassava candidates carried over from Just Fruits, not a complete
+for review, not historical conclusions. The current review contains four
+provisional Cassava and seven provisional Taro candidates, not a complete
 location inventory.
 
 ## Local setup

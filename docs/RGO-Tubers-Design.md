@@ -26,11 +26,12 @@ questions.
 
 ## Location decisions
 
-The location review contains two provisional Cassava suggestions carried over
-from Just Fruits (Biobio and Sachchaa Mukku) and two provisional Taro
-suggestions from Melanesia (Biak and Ghari). They are leads for review, not
-approved assignments. A complete candidate inventory and decisions for all
-three crops remain to be developed.
+The location review contains four provisional Cassava suggestions (Biobio,
+Sachchaa Mukku, Lages, and Parnagua), including two carried over from Just
+Fruits, and seven provisional Taro suggestions from Melanesia and Polynesia
+(Biak, Ghari, Beqa Lagoon, Maiana Atoll, Uvea Atoll, Savaii, and Vauvau). They
+are leads for review, not approved assignments. A complete candidate inventory
+and decisions for all three crops remain to be developed.
 
 For the New World review, use existing `legumes` RGOs across most of Central
 and South America as priority candidates for replacement with cassava or sweet
