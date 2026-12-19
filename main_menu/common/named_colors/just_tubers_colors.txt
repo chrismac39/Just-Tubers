@@ -1,0 +1,5 @@
+﻿colors = {
+	goods_cassava = rgb { 190 155 94 }
+	goods_sweetpotato = rgb { 196 91 69 }
+	goods_taro = rgb { 137 88 135 }
+}

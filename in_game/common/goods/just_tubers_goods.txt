@@ -1,0 +1,61 @@
+﻿cassava = {
+	method = farming
+	category = raw_material
+	color = goods_cassava
+
+	food = 8
+	default_market_price = 1
+
+	demand_add = {
+		all = 0.001
+	}
+
+	demand_multiply = {
+		upper = 2
+	}
+
+	no_demand_if_no_market_availability = yes
+	origin_in_new_world = yes
+	custom_tags = { american_origin_goods new_world_goods }
+}
+
+taro = {
+	method = farming
+	category = raw_material
+	color = goods_taro
+
+	food = 8
+	default_market_price = 1
+
+	demand_add = {
+		all = 0.001
+	}
+
+	demand_multiply = {
+		upper = 2
+	}
+
+	no_demand_if_no_market_availability = yes
+	custom_tags = { asian_origin_goods old_world_goods }
+}
+
+sweetpotato = {
+	method = farming
+	category = raw_material
+	color = goods_sweetpotato
+
+	food = 8
+	default_market_price = 1
+
+	demand_add = {
+		all = 0.001
+	}
+
+	demand_multiply = {
+		upper = 2
+	}
+
+	no_demand_if_no_market_availability = yes
+	origin_in_new_world = yes
+	custom_tags = { american_origin_goods new_world_goods }
+}

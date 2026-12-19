@@ -1,0 +1,92 @@
+﻿can_extract_cassava = {
+	positive = "gfx/interface/icons/modifier_types/cassava_positive.dds"
+}
+ban_exports_of_cassava = {
+	positive = "gfx/interface/icons/modifier_types/cassava_negative.dds"
+}
+ban_imports_of_cassava = {
+	positive = "gfx/interface/icons/modifier_types/cassava_negative.dds"
+}
+local_cassava_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/cassava_positive.dds"
+}
+global_cassava_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/cassava_positive.dds"
+}
+global_cassava_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_cassava_pop_demand.dds"
+}
+cassava_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/cassava_impacts_inflation.dds"
+}
+cassava_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/cassava_impacts_inflation.dds"
+}
+local_cassava_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/cassava_positive.dds"
+}
+global_cassava_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/cassava_positive.dds"
+}
+
+can_extract_sweetpotato = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_positive.dds"
+}
+ban_exports_of_sweetpotato = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_negative.dds"
+}
+ban_imports_of_sweetpotato = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_negative.dds"
+}
+local_sweetpotato_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_positive.dds"
+}
+global_sweetpotato_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_positive.dds"
+}
+global_sweetpotato_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_sweetpotato_pop_demand.dds"
+}
+sweetpotato_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_impacts_inflation.dds"
+}
+sweetpotato_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_impacts_inflation.dds"
+}
+local_sweetpotato_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_positive.dds"
+}
+global_sweetpotato_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/sweetpotato_positive.dds"
+}
+
+can_extract_taro = {
+	positive = "gfx/interface/icons/modifier_types/taro_positive.dds"
+}
+ban_exports_of_taro = {
+	positive = "gfx/interface/icons/modifier_types/taro_negative.dds"
+}
+ban_imports_of_taro = {
+	positive = "gfx/interface/icons/modifier_types/taro_negative.dds"
+}
+local_taro_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/taro_positive.dds"
+}
+global_taro_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/taro_positive.dds"
+}
+global_taro_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_taro_pop_demand.dds"
+}
+taro_impacts_inflation = {
+	positive = "gfx/interface/icons/modifier_types/taro_impacts_inflation.dds"
+}
+taro_used_for_minting = {
+	positive = "gfx/interface/icons/modifier_types/taro_impacts_inflation.dds"
+}
+local_taro_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/taro_positive.dds"
+}
+global_taro_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/taro_positive.dds"
+}

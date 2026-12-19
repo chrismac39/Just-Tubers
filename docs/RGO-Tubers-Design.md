@@ -2,14 +2,17 @@
 
 ## Status and scope
 
-Just Tubers is a standalone EU5 RGO project for crops whose edible yield is
-primarily harvested from underground storage organs. The initial roster is
-cassava, taro, and sweet potato. This is a design scaffold: no game goods,
-location assignments, balancing, or production changes have been implemented.
+Just Tubers is an EU5 RGO project for crops whose edible yield is primarily
+harvested from underground storage organs. The initial roster is cassava,
+taro, and sweet potato. Their raw-material goods and shared demand/modifier
+support are implemented. Location assignments, climate potentials, crop
+diffusion, and economic balancing remain unimplemented.
 
 The target timeframe is 1337–1836. Native cultivation at the 1337 start and
 later crop diffusion must be researched separately; modern cultivation alone
-does not establish a starting RGO.
+does not establish a starting RGO. Until that work is complete, the goods use
+the vanilla potato food, price, and demand baseline without any starting
+location assignments.
 
 ## Initial crop roster
 

@@ -1,0 +1,5 @@
+﻿TRY_INJECT:pop_demand = {
+	cassava = 1
+	sweetpotato = 1
+	taro = 1
+}
